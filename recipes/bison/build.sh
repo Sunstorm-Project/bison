@@ -1,7 +1,7 @@
 PKG_CODE="SSTbison"
 VERSION="3.8.2"
 URL="https://ftpmirror.gnu.org/gnu/bison/bison-3.8.2.tar.xz"
-SHA256=""
+SHA256="9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2"
 
 build_bison() {
     banner "Building: bison ${VERSION}"
